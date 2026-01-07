@@ -1,0 +1,35 @@
+*{
+    background-color: rgb(255, 0, 200);
+    background:url(https://wallpaperaccess.com/full/5538211.jpg);
+}
+
+.head{
+    display: flex;
+    gap: 20px;
+}
+
+.contact-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(6px);
+
+  padding: 20px 30px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+  width: 280px;
+  z-index: 5;
+}
+
+.contact-box img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+  margin-bottom: 10px;
+}
